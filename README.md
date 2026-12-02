@@ -85,10 +85,12 @@ The final output directory appears only after the required checks pass. A missin
 
 The [0.7 evidence contract](docs/project/PROJECT_BUNDLE_V07.md), [model card](docs/project/MODEL_CARD.md), [data card](docs/project/DATA_CARD.md), [provenance record](PROVENANCE.md), [third-party notices](THIRD_PARTY_NOTICES.md), and [CycloneDX software bill of materials](SBOM.cdx.json) describe the implemented boundaries. Dependencies are pinned in `requirements.lock`. Linux, macOS and Windows jobs execute the test and acceptance paths in GitHub Actions; a passing job applies only to its exact commit and environment.
 
-Security-sensitive reports should follow [SECURITY.md](SECURITY.md). This source release does not establish a DOI, copyright registration, regulatory certification or production approval.
+Security-sensitive reports should follow [SECURITY.md](SECURITY.md).
 
 ## Citation and license
 
 Xiaotong Zhu maintains this release. Citation metadata, including ORCID [0009-0000-4680-095X](https://orcid.org/0009-0000-4680-095X), is provided in [`CITATION.cff`](CITATION.cff).
+
+The **0.7.2rc1 source archive** is available on Zenodo at [10.5281/zenodo.24746508](https://doi.org/10.5281/zenodo.24746508). It archives the software source from commit [`4607707`](https://github.com/xiaotongzhu184-lang/financial-ai-evidence-bundle/tree/46077075acdfe6f40d0b2fb9462fa130d1202bf5) under Apache-2.0. The deposit contains the source ZIP only.
 
 Original project code and documentation are released under the Apache License 2.0; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). Third-party components, public-source extracts and separately obtained datasets retain their own terms as described in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), [`PROVENANCE.md`](PROVENANCE.md), and the relevant data cards.
