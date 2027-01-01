@@ -10,7 +10,7 @@ requires-python = ">=3.12,<3.13"
 authors = [{name = "Xiaotong Zhu"}]
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
-dependencies = ["tenacity==9.2.1", "scikit-learn==1.9.1", "jsonschema==4.26.0", "duckdb==2.0.1", "certifi==2026.11.20", "xgboost-cpu==3.4.1; platform_system == 'Linux'", "xgboost==3.4.1; platform_system != 'Linux'"]
+dependencies = ["tenacity==9.2.1", "scikit-learn==1.10.0", "jsonschema==4.26.0", "duckdb==2.0.1", "certifi==2026.11.20", "xgboost-cpu==3.4.1; platform_system == 'Linux'", "xgboost==3.4.1; platform_system != 'Linux'"]
 dynamic = ["version"]
 classifiers = [
   "Development Status :: 3 - Alpha",
